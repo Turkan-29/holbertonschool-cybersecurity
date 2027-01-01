@@ -1,3 +1,3 @@
 #!/bin/bash
-# Print effective username
 id -un
+# Print effective username
