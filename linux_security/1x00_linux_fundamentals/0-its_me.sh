@@ -1,3 +1,3 @@
 #!/bin/bash
-whoami
-
+# Print effective username
+id -un
