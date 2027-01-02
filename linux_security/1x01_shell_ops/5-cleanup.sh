@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/bin/bash
 
 FILE="${1:-/opt/hr/to_delete.txt}"
 
